@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            display: grid;
+            grid-template-columns: repeat(4,1fr);
+            grid-template-rows: repeat(3, 200px)60px 60px;
+         gap: 20px;
+        }
+        .box{
+            background-color: aqua;
+            font-size: 3em;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: rgb(1, 13, 20);
+            border-radius: 20px;
+            
+        }
+        .box:hover{
+            background-color: rgb(237, 9, 62);
+        }
+        #boxii{
+            grid-row: span 5;
+        }
+        #boxiii{
+            grid-column: span 3;
+        }
+        @media screen and (max-width:576px){
+            .container{
+                flex-direction: row;
+            }
+            
+        }
+
+    </style>
+</head>
+<body>
+    <h2>flex and grid collage</h2>
+    <div class="container">
+        <div class="box" id="boxii">box</div>
+        <div class="box" id="boxi">box</div>
+        <div class="box" id="boxi">box</div>
+        <div class="box" id="boxi">box</div>
+        <div class="box" id="boxi">box</div>
+        <div class="box" id="boxi">box</div>
+        <div class="box" id="boxi">box</div>
+        <div class="box" id="boxi">box</div>
+        <div class="box" id="boxi">box</div>
+        <div class="box" id="boxi">box</div>
+        <div class="box" id="boxiii">box</div>
+        <div class="box" id="boxiii">box</div>
+    </div>
+</body>
+</html>

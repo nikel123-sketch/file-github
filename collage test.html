@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>flex and grid collage</title>
+    <style>
+        .container{
+            display: grid;
+            grid-template-columns: repeat(4,1fr);
+            grid-template-rows: repeat(3,200px) 80px 80px;
+            gap: 20px;
+        }
+        .box{
+            background-color: aqua;
+            font-size: 4em;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        #boxii{
+            grid-row: span 5;
+        }
+        #boxiii{
+            grid-column: span 3;
+        }
+
+    </style>
+</head>
+<body>
+    <h1>flex and grid collage</h1>
+    <div class="container">
+        <div class="box" id="boxii">box</div>
+        <div class="box" id="boxi">box</div>
+        <div class="box" id="boxi">box</div>
+        <div class="box" id="boxi">box</div>
+        <div class="box" id="boxi">box</div>
+        <div class="box" id="boxi">box</div>
+        <div class="box" id="boxi">box</div>
+        <div class="box" id="boxi">box</div>
+        <div class="box" id="boxi">box</div>
+        <div class="box" id="boxi">box</div>
+        <div class="box" id="boxiii">box</div>
+        <div class="box" id="boxiii">box</div>
+    </div>
+    
+</body>
+</html>
